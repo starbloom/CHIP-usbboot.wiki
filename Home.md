@@ -11,8 +11,11 @@ Now use a wire to connect the FEL and Ground, then connect your CHIP computer us
 
 Once it's powered on, type "cd output/image; ./startusbboot".  It takes about 20 seconds to upload the new kernel and images to CHIP and another 10 seconds to boot.  But you should be able to connect through "screen /dev/ttyACM0 115200".  If you do hook up TV and USB keyboard, there is a second console waiting for you there.  The root file system is mounted at /mnt.
 
-Special thanks:
+Feel free to customize the RAMFS or additional packages.  I am using CHIP as my mini wifi router/repeater as we speak.
 
-[A rescue tool. no uart by Guest ](https://bbs.nextthing.co/t/a-rescue-tool-no-uart/9042)
-[Compile the Linux kernel for Chip: my personal HOWTO by renzo](https://bbs.nextthing.co/t/compile-the-linux-kernel-for-chip-my-personal-howto/2669)
-and many other helpful posts on https://bbs.nextthing.co/ 
+Special thanks to the following folks... You gave me the idea to put the buildroot together with USB boot.  Thanks.
+
+* [A rescue tool. no uart by Guest ](https://bbs.nextthing.co/t/a-rescue-tool-no-uart/9042)
+* [Compile the Linux kernel for Chip: my personal HOWTO by renzo](https://bbs.nextthing.co/t/compile-the-linux-kernel-for-chip-my-personal-howto/2669)
+* and many other helpful posts on https://bbs.nextthing.co/ 
+
